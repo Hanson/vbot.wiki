@@ -1,4 +1,4 @@
-
+文字信息是最基础的信息之一，该类主要属性为 isAt，用于群组时判断是否@了自己
 
 ### 基础类型
 
@@ -64,3 +64,27 @@ Array
 )
 
 ```
+
+## 方法
+
+`Text::send($username, 'hello vbot');` 发送文字消息
+
+## 栗子
+```
+$robot->server->setMessageHandler(function ($message) use ($path) {
+    
+    // 收到消息时自动回复文字消息
+    Text::send($message->from['UserName'], 'Hello, I'm Vbot');
+
+    // @我自动回复
+    if($message->isAt){
+        return 'Why you @ me?';
+    }
+
+    // 直接返回字符串同样有用
+    return 'Hello, I'm Vbot';
+});
+```
+
+
+
