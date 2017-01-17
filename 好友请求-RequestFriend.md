@@ -1,3 +1,4 @@
+在info中，province在国内代表的是省份，如果是国外，则是国家名（如：Britain London）
 
 ## 属性
 
@@ -6,8 +7,6 @@
 | [msg](#msg)       | array | 文字消息的原始数组                       |
 | info              | array | 请求好友信息,等同于`msg['RecommendInfo']`|
 | avatar            | string| 头像链接                                |
-| province          | string| 中文省份                                |
-| city              | string| 中文城市                                |
 | const ADD         | int   | 常量，添加好友的code                     |
 | const VIA         | int   | 常量，通过好友的code(通过好友需要用到)    |
 
