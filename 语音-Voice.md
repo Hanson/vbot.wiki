@@ -65,10 +65,6 @@ Array
 )
 ```
 
-## 方法
-
-`Text::send($username, 'hello vbot');` 发送文字消息
-
 ## 栗子
 ```
 $robot->server->setMessageHandler(function ($message){
