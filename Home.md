@@ -14,7 +14,7 @@ Welcome to the vbot wiki!
     - [表情 Emoticon](表情 Emoticon)
   - [位置 Location](位置 Location)
   - [撤回 Recall](撤回 Recall)
-  - [推荐好友 Recommend](推荐好友 Recommend)
+  - [推荐名片 Recommend](推荐名片 Recommend)
   - [红包 RedPacket](红包 RedPacket)
   - [好友请求 RequestFriend](好友请求 RequestFriend)
   - [分享 Share](分享 Share)
