@@ -11,7 +11,7 @@ Message 是所有消息类的父类，也就是所有消息都含有以下的属
 | content              | string| 转为中文的内容                          |
 | time                 | int   | 消息发送的时间戳                        |
 | [fromType](#fromType)| string| 消息发送者类型                          |
-| msg                  | array | 消息原始数据                            |
+| msg                  | array | 消息原始数据（之后每个消息类都会有栗子）  |
 
 
 ### from
