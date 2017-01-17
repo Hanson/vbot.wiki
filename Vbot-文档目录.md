@@ -1,6 +1,11 @@
 Welcome to the vbot wiki!
 
-- [消息 Message](消息 Message)
+- 基本使用
+  - [安装](安装)
+  - [配置](配置)
+  - [处理器 Handler](处理器 Handler)
+
+- [消息 Message](消息 Message)(先看这个再看其他消息)
   - [文字 Text](文字 Text)
   - [语音 Voice](语音 Voice)
   - [图片 Image](图片 Image)
