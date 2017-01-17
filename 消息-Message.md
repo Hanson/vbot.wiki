@@ -4,17 +4,19 @@ Message 是所有消息类的父类，也就是所有消息都含有以下的属
 
 ### 基础类型
 
-| 属性              | 类型   | 含义                                  |
-| ---------------   | ------| --------------------                  |
-| [from](#from)     | array | 消息来源(群,联系人等)                   |
-| [sender](#sender) | array | 群消息发送者(只有消息来源为群主才不为空)  |
-| content           | string| 转为中文的内容                          |
-| time              | int   | 消息发送的时间戳                        |
-| fromType          | string| 消息发送者类型                          |
-| msg               | array | 消息原始数据                            |
+| 属性                 | 类型   | 含义                                  |
+| ---------------      | ------| --------------------                  |
+| [from](#from)        | array | 消息来源(群,联系人等)                   |
+| [sender](#sender)    | array | 群消息发送者(只有消息来源为群主才不为空)  |
+| content              | string| 转为中文的内容                          |
+| time                 | int   | 消息发送的时间戳                        |
+| [fromType](#fromType)| string| 消息发送者类型                          |
+| msg                  | array | 消息原始数据                            |
 
 
 ### from
+
+消息来源
 
 ```
 [Uin] => 0
@@ -81,7 +83,9 @@ Message 是所有消息类的父类，也就是所有消息都含有以下的属
 
 ```
 
-### sender
+### sender 
+
+群消息的发送者（非群组时为空）
 
 ```
  Array
@@ -118,3 +122,15 @@ Message 是所有消息类的父类，也就是所有消息都含有以下的属
     [EncryChatRoomId] =>
 )
 ```
+
+### fromType
+
+消息发送者的类型
+
+- `System` 系统消息
+- `Self` 自己发送的消息
+- `Group` 群组消息
+- `Contact` 联系人消息
+- `Official` 公众号消息
+- `Special` 特殊账号消息
+- `Unknown` 未知消息
