@@ -71,7 +71,7 @@ Array
 
 ## 栗子
 ```
-$robot->server->setMessageHandler(function ($message) use ($path) {
+$robot->server->setMessageHandler(function ($message){
     
     // 收到消息时自动回复文字消息
     Text::send($message->from['UserName'], 'Hello, I'm Vbot');
