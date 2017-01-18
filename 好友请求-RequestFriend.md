@@ -4,7 +4,7 @@
 
 | 属性              | 类型   | 含义                                   |
 | ---------------   | ------| --------------------                   |
-| [msg](#msg)       | array | 文字消息的原始数组                       |
+| [msg](#msg)       | array |  消息的原始数组                         |
 | info              | array | 请求好友信息,等同于`msg['RecommendInfo']`|
 | avatar            | string| 头像链接                                |
 | const ADD         | int   | 常量，添加好友的code                     |
