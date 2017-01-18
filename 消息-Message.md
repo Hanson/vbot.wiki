@@ -6,6 +6,8 @@ Message的`msg['MsgId']`为一个很重要的属性，代表着一个消息的ID
 
 **所有的msg中的content都是经过`html_entity_decode()`以及`str_replace('<br/>', "\n", $content)`的处理**
 
+**_所有的message子类都会保存在`Hanson\Vbot\Collections\Message`中_**
+
 ## 基础属性
 
 | 属性                 | 类型   | 含义                                  |
@@ -138,3 +140,7 @@ Message的`msg['MsgId']`为一个很重要的属性，代表着一个消息的ID
 - `Official` 公众号消息
 - `Special` 特殊账号消息
 - `Unknown` 未知消息
+
+## 获取某条历史信息
+
+`message()->get($msgId)`
