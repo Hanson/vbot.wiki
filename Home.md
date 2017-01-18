@@ -24,6 +24,7 @@ Welcome to the vbot wiki!
   - [转账 Transfer](转账 Transfer)
 
 - [联系人](联系人)
+  - [自己 Myself](自己 Myself)
   - [用户 Account](用户 Account)
   - [联系人 Contact](联系人 Contact)
   - [群组 Group](群组 Group)
