@@ -64,7 +64,7 @@
 $robot->server->setMessageHandler(function ($message){
         // 手机点击聊天事件
     if($message instanceof Touch){
-        Text::send($message->to['UserName'], "我点击了此群");
+        Text::send($message->msg['ToUserName'], "我点击了此聊天");
     }
 });
 ```
