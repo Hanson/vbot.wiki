@@ -23,4 +23,12 @@ Welcome to the vbot wiki!
   - [点击联系人 Touch](点击联系人 Touch)
   - [转账 Transfer](转账 Transfer)
 
+- [联系人](联系人)
+  - [用户 Account](用户 Account)
+  - [联系人 Contact](联系人 Contact)
+  - [群组 Group](群组 Group)
+  - [群组成员 Member](群组成员 Member)
+  - [公众号 Official](公众号 Official)
+  - [特殊账号 Special](特殊账号 Special)
+
 - [Vbot实际应用](Vbot实际应用)
