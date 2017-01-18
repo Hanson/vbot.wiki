@@ -6,7 +6,7 @@ Message的`msg['MsgId']`为一个很重要的属性，代表着一个消息的ID
 
 **所有的msg中的content都是经过`html_entity_decode()`以及`str_replace('<br/>', "\n", $content)`的处理**
 
-**所有的message子类都会保存在`Hanson\Vbot\Collections\Message`中，可以通过 [message()](获取某条历史信息) 获取存储message的单例实例**
+**所有的message子类都会保存在`Hanson\Vbot\Collections\Message`中，可以通过 [message()](#获取某条历史信息) 获取存储message的单例实例**
 
 ## 基础属性
 
