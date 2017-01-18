@@ -32,4 +32,6 @@ Welcome to the vbot wiki!
   - [公众号 Official](公众号 Official)
   - [特殊账号 Special](特殊账号 Special)
 
+- [其他](其他)
+
 - [Vbot实际应用](Vbot实际应用)
