@@ -22,3 +22,5 @@ Welcome to the vbot wiki!
   - [分享 Share](分享 Share)
   - [点击联系人 Touch](点击联系人 Touch)
   - [转账 Transfer](转账 Transfer)
+
+- [Vbot实际应用](Vbot实际应用)
