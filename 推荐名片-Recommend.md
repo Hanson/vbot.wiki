@@ -3,7 +3,7 @@
 
 | 属性              | 类型   | 含义                              |
 | ---------------   | ------| --------------------              |
-| [msg](#msg)       | array | 文字消息的原始数组                  |
+| [msg](#msg)       | array |  消息的原始数组                    |
 | [info](#info)     | array | 推荐信息，等同于msg['RecommendInfo']|
 | bigAvatar         | string| 大头像链接                         |
 | smallAvatar       | string| 小头像链接                         |
