@@ -2,8 +2,8 @@ Welcome to the vbot wiki!
 
 - 基本使用
   - [安装](安装)
-  - [配置](配置)
   - [处理器 Handler](处理器 Handler)
+  - [使用](使用)
 
 - [消息 Message](消息 Message)(先看这个再看其他消息)
   - [文字 Text](文字 Text)
