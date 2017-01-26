@@ -16,6 +16,7 @@ Welcome to the vbot wiki!
     - [图片 Image](图片 Image)
     - [视频 Video](视频 Video)
     - [表情 Emoticon](表情 Emoticon)
+    - [文件 File](文件 File)
   - [位置 Location](位置 Location)
   - [撤回 Recall](撤回 Recall)
   - [推荐名片 Recommend](推荐名片 Recommend)
