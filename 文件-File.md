@@ -64,17 +64,12 @@ Array
 )
 ```
 
-## 方法
-
-`Image::send($username, $image);`  发送图片消息， `$image`为图片路径
-`Image::sendByMsgId($username, $msgId);` 发送某消息id的图片
-
 ## 栗子
 ```
 $robot->server->setMessageHandler(function ($message){
-    // 发送收到的图片
-    if ($message instanceof Image) {
-        return $message;
+    // 发送收到的文件名
+    if ($message instanceof File) {
+        return '收到文件：' . $message->title;
     }
 });
 ```
