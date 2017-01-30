@@ -7,7 +7,7 @@
 | title             | string| 分享标题               |
 | description       | string| 分享描述               |
 | url               | string| 分享链接               |
-| app               | string| 分享来源APP（非APP为空）|
+| app               | string| 公众号来源名称         |
 
 ### msg
 
