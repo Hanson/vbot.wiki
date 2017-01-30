@@ -23,6 +23,7 @@ Welcome to the vbot wiki!
   - [红包 RedPacket](红包 RedPacket)
   - [好友请求 RequestFriend](好友请求 RequestFriend)
   - [分享 Share](分享 Share)
+  - [公众号推送 Official](公众号推送 Official)
   - [点击联系人 Touch](点击联系人 Touch)
   - [转账 Transfer](转账 Transfer)
 
