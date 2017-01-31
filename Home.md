@@ -26,6 +26,7 @@ Welcome to the vbot wiki!
   - [公众号推送 Official](公众号推送 Official)
   - [点击联系人 Touch](点击联系人 Touch)
   - [转账 Transfer](转账 Transfer)
+  - [小程序 Mina](小程序 Mina)
 
 - [联系人](联系人)
   - [自己 Myself](自己 Myself)
