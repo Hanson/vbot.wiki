@@ -2,8 +2,6 @@ Welcome to the vbot wiki!
 
 - [原理](原理)
 
-- [最近更新](最近更新)
-
 - 基本使用
   - [安装](安装)
   - [处理器 Handler](处理器 Handler)
