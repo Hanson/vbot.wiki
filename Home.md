@@ -38,4 +38,3 @@ Welcome to the vbot wiki!
   - [特殊账号 Special](特殊账号 Special)
 
 - [其他](其他)
-- [Q&A](Q&A)
