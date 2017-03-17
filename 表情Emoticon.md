@@ -74,6 +74,9 @@ $robot->server->setMessageHandler(function ($message){
     if ($message instanceof Emoticon) {
         return $message;
     }
+
+    // 表情库随机发送表情
+    Emoticon::sendRandom($message->from['UserName']); 
 });
 ```
 
