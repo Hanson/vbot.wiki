@@ -39,3 +39,4 @@ Welcome to the vbot wiki!
 
 - [其他](其他)
 - [Q&A](Q&A)
+- [donate 名单](donate名单)
