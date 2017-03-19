@@ -2,6 +2,8 @@ Welcome to the vbot wiki!
 
 - [原理](原理)
 
+- [to do list](todolist)
+
 - 基本使用
   - [安装](安装)
   - [处理器 Handler](处理器Handler)
@@ -31,7 +33,7 @@ Welcome to the vbot wiki!
 - [联系人](联系人)
   - [自己 Myself](自己Myself)
   - [用户 Account](用户Account)
-  - [联系人 Contact](联系人Contact)
+  - [联系 人Contact](联系人Contact)
   - [群组 Group](群组Group)
   - [群组成员 Member](群组成员Member)
   - [公众号 Official](公众号Official)
@@ -39,3 +41,4 @@ Welcome to the vbot wiki!
 
 - [其他](其他)
 - [Q&A](Q&A)
+- [donate 名单](donate名单)
