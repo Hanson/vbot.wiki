@@ -1,10 +1,15 @@
 
+
 vbot 的发展离不开大家的支持，无论是star或者donate，本人都衷心的感谢各位，也会尽自己的绵薄之力把 vbot 做到最好。
 
-donate 名单 （排名按时间顺序）
+donate 名单 （排名按时间倒序）
 
 |捐助者|金额|
 |-----|----|
+|匿名| ￥6.66|
+|[包菜网](http://baocai.us)| ￥16.88|
+|[BEIBEI123](https://github.com/beibei123)| ￥28.88|
+|[Steven Lei](https://github.com/stevenlei)| ￥88|
 |9688| ￥8.88|
 |[kisexu](https://github.com/kisexu)| ￥88|
 |匿名的某师兄| ￥181.8|
@@ -12,5 +17,6 @@ donate 名单 （排名按时间顺序）
 |A梦|￥18.88 * 4 |
 |[toby2016](https://github.com/toby2016)|￥5|
 
+打赏时请记得备注上你的github账号或者其他链接，谢谢支持！
 
 <img src="https://ww2.sinaimg.cn/large/685b97a1gy1fd61orxreaj20yf19fmz1.jpg" height="320"><img src="https://ww2.sinaimg.cn/large/685b97a1gy1fd61qscynwj20ng0zk0tx.jpg" height="320">
