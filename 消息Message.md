@@ -15,6 +15,7 @@ Message的`msg['MsgId']`为一个很重要的属性，代表着一个消息的ID
 | [from](#from)        | array | 消息来源(群,联系人等)                   |
 | [sender](#sender)    | array | 群消息发送者(只有消息来源为群主才不为空)  |
 | content              | string| 转为中文的内容                          |
+| message              | string| 转为格式后的消息                          |
 | time                 | int   | 消息发送的时间戳                        |
 | [fromType](#fromType)| string| 消息发送者类型                          |
 | msg                  | array | 消息原始数据(已废弃) |
@@ -26,108 +27,847 @@ Message的`msg['MsgId']`为一个很重要的属性，代表着一个消息的ID
 消息来源
 
 ```
-[Uin] => 0
-[UserName] => @096fa7d4813f5ec62cb349b584dd4ff4
-[NickName] => HanSon
-[HeadImgUrl] => /cgi-bin/mmwebwx-bin/webwxgeticon?seq=660180556&username=@096fa7d4813f5ec62cb349b584dd4ff4&skey=@crypt_7528fc6a_e4bdb41352c086dfef3137b30dea8dd8
-[ContactFlag] => 3
-[MemberCount] => 0
-[MemberList] =>  Array  // 当from为群组时，会有member，否则为空数组
-(
-  [0] => Array
-      (
-          [Uin] => 0
-          [UserName] => @136ddfd8c0bfad11567dcfb9179385b6
-          [NickName] => 测试
-          [AttrStatus] => 69635
-          [PYInitial] =>
-          [PYQuanPin] =>
-          [RemarkPYInitial] =>
-          [RemarkPYQuanPin] =>
-          [MemberStatus] => 0
-          [DisplayName] =>
-          [KeyWord] => yin
-      )
-
-  [1] => Array
-      (
-          [Uin] => 0
-          [UserName] => @bd04ef625c2f6449c207b0506d4bfe55
-          [NickName] => HanSon
-          [AttrStatus] => 33784831
-          [PYInitial] =>
-          [PYQuanPin] =>
-          [RemarkPYInitial] =>
-          [RemarkPYQuanPin] =>
-          [MemberStatus] => 0
-          [DisplayName] =>
-          [KeyWord] => fas
-      )
-)
-[RemarkName] =>
-[HideInputBarFlag] => 0
-[Sex] => 1
-[Signature] => Keep Learning, Keep Running // 个性签名
-[VerifyFlag] => 0
-[OwnerUin] => 0
-[PYInitial] => HANSON
-[PYQuanPin] => HanSon
-[RemarkPYInitial] =>
-[RemarkPYQuanPin] =>
-[StarFriend] => 0
-[AppAccountFlag] => 0
-[Statues] => 0
-[AttrStatus] => 33784831
-[Province] => 广东
-[City] => 广州
-[Alias] => hanson // 微信号
-[SnsFlag] => 17
-[UniFriend] => 0
-[DisplayName] =>
-[ChatRoomId] => 0
-[KeyWord] => fas
-[EncryChatRoomId] =>
-
-```
-
-### sender 
-
-群消息的发送者（非群组时为空）
-
-```
- Array
-(
-    [Uin] => 0
-    [UserName] => @bd04ef625c2f6449c207b0506d4bfe55
-    [NickName] => HanSon
-    [HeadImgUrl] => /cgi-bin/mmwebwx-bin/webwxgeticon?seq=660180556&username=@bd04ef625c2f6449c207b0506d4bfe55&skey=@crypt_7528fc6a_185c4ce43b8228a627cd93080c0391f5
-    [ContactFlag] => 3
-    [MemberCount] => 0
-    [MemberList] => Array()
-    [RemarkName] =>
-    [HideInputBarFlag] => 0
-    [Sex] => 1
-    [Signature] => Keep Learning, Keep Running
-    [VerifyFlag] => 0
-    [OwnerUin] => 0
-    [PYInitial] => HANSON
-    [PYQuanPin] => HanSon
-    [RemarkPYInitial] =>
-    [RemarkPYQuanPin] =>
-    [StarFriend] => 0
-    [AppAccountFlag] => 0
-    [Statues] => 0
-    [AttrStatus] => 33784831
-    [Province] => 广东
-    [City] => 广州
-    [Alias] => hanson //微信号
-    [SnsFlag] => 17
-    [UniFriend] => 0
-    [DisplayName] =>
-    [ChatRoomId] => 0
-    [KeyWord] => fas
-    [EncryChatRoomId] =>
-)
+{
+  "title": {},
+  "description": {},
+  "url": "",
+  "app": {},
+  "from": {
+    "Uin": 0,
+    "UserName": "@@b761d35ece918bbff572e875388dfba288933cf7cb708cfb0d39f511a829e669",
+    "NickName": "高速公路第2服务区",
+    "HeadImgUrl": "/cgi-bin/mmwebwx-bin/webwxgetheadimg?seq=623588083&username=@@b761d35ece918bbff572e875388dfba288933cf7cb708cfb0d39f511a829e669&skey=",
+    "ContactFlag": 2,
+    "MemberCount": 54,
+    "MemberList": [
+      {
+        "Uin": 0,
+        "UserName": "@8e995be48c34605209d04429b3abfc55be2f1807040aa5fcd31ec1dde9a3c9d5",
+        "NickName": "J1ajs",
+        "AttrStatus": 237669,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@77a133f943049558c46917402f566a2d426eae72895e050f8f6468d6df4f4877",
+        "NickName": "吴振强",
+        "AttrStatus": 4133,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@9de9ca7da3877a93e909caa1ffbbf057a620f8a1a4a6ebca64baa2f9fd1b41e6",
+        "NickName": "Lneoi",
+        "AttrStatus": 4193,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@ad1063338868549fab540b8229ab7aad76bf1aa7d01ef9d9746a6b96bd484244",
+        "NickName": "小马哥",
+        "AttrStatus": 102501,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "张俊宏",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@9780186f2beb5fe108d85384c55ca927",
+        "NickName": "阿柱",
+        "AttrStatus": 102503,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": "kil"
+      },
+      {
+        "Uin": 0,
+        "UserName": "@7ccbb3922f8def4f169dc3aef6af5ca7a2751492c00dd7d594c6db3306c67837",
+        "NickName": "梓斌",
+        "AttrStatus": 16886245,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@b4552db17c903337072e18abbba9076075fb53b65b0f22f2861bfc6acfe369c6",
+        "NickName": "张豪",
+        "AttrStatus": 241765,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@b344d63369dcc71d2706057089f993435275d47eb9b32a36d200d2c6147f08c7",
+        "NickName": "大雄",
+        "AttrStatus": 168229,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "大雄",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@7ce4b41a89e46da97371ef19cb7931d2",
+        "NickName": "✌✌",
+        "AttrStatus": 239079,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": "viv"
+      },
+      {
+        "Uin": 0,
+        "UserName": "@fa96b684da35326688a866e810693142",
+        "NickName": "小乙",
+        "AttrStatus": 33788007,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": "zij"
+      },
+      {
+        "Uin": 0,
+        "UserName": "@3bb0f0ce97d1e049528c0fcc1f6ea38b36c6e9262fe7d0e80d77a08654ae2d35",
+        "NickName": "🎏陈文俊",
+        "AttrStatus": 104869,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@e642e30241e62aef5ae92ce78739d086e7553b1d5a842afbdacf49955ca6e32a",
+        "NickName": "新雄😏",
+        "AttrStatus": 98341,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@b7ed2b52f9784e4df3ead1299b3b97b91f4f538eddb61b83f7cb701137773ce4",
+        "NickName": "👄",
+        "AttrStatus": 98789,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "梓玲",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@a2e7d13ea3f5beebf7ce0db582e1ce68f9f6bafbbd99d7ef14164ecbc7321293",
+        "NickName": "若無ㄨ其事🐝",
+        "AttrStatus": 102501,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "刘志锋",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@c1fc07cf751d3af964c1e58421e8f7602f9c71cd12f60dea5a3078d41875bba0",
+        "NickName": "WADE",
+        "AttrStatus": 16953445,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "梁朝伟",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@87f289b76b73f8d9e2d275d282c06ff7",
+        "NickName": "好大一只蚂蚁",
+        "AttrStatus": 203127,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "蚁振杰",
+        "KeyWord": "ant"
+      },
+      {
+        "Uin": 0,
+        "UserName": "@17a4d6272f20400d9fef993b0d20fb21",
+        "NickName": "Andrew",
+        "AttrStatus": 4321383,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": "yan"
+      },
+      {
+        "Uin": 0,
+        "UserName": "@564d6a6bf39ba8f819947f53ea338e3942293665ba081a0a8860a8731e73b958",
+        "NickName": "与蓝同在",
+        "AttrStatus": 233589,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@39ae2a67afa663bdf8b543f43c9a3e70",
+        "NickName": "Ｈｙｃ",
+        "AttrStatus": 244071,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "黄艺超",
+        "KeyWord": "hyc"
+      },
+      {
+        "Uin": 0,
+        "UserName": "@8edbdd5a02a3d00297d1ecf787705dd0",
+        "NickName": "GinZan",
+        "AttrStatus": 16846951,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": "zjc"
+      },
+      {
+        "Uin": 0,
+        "UserName": "@0e666a2f133b38b13522b62e8b3bb8db",
+        "NickName": "H桂创🙇🏾",
+        "AttrStatus": 112679,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "胡桂创",
+        "KeyWord": "huj"
+      },
+      {
+        "Uin": 0,
+        "UserName": "@d59c1762ff1583d4922b3939f070c0c0",
+        "NickName": "天宇鹏",
+        "AttrStatus": 4297127,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": "L65"
+      },
+      {
+        "Uin": 0,
+        "UserName": "@d025fb6c314fd2d4bf3078ea3a52a532",
+        "NickName": "阿北",
+        "AttrStatus": 33657959,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": "bzr"
+      },
+      {
+        "Uin": 0,
+        "UserName": "@462085fa307b58a3d04f426991ace164",
+        "NickName": "🙊马后炮嘎嘎📢",
+        "AttrStatus": 17012903,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "已成仙",
+        "KeyWord": "mhy"
+      },
+      {
+        "Uin": 0,
+        "UserName": "@3ff47383599e7865f33a2d1f26888578cd0174434a8d69ec225af6e94c4f7b63",
+        "NickName": "空军建军节",
+        "AttrStatus": 16877693,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "土华",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@5162d362815bf2205a4610014c212448",
+        "NickName": "黄若冷",
+        "AttrStatus": 33787943,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": "yon"
+      },
+      {
+        "Uin": 0,
+        "UserName": "@32cd978e28dda23eb5d6992f7b5b57c740ca47528da64cdfe663d2d97a7f910f",
+        "NickName": "此sm非彼SM",
+        "AttrStatus": 110693,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@676b5803ac247498fef86f7e9cf5727c",
+        "NickName": "楚岸",
+        "AttrStatus": 16814591,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": "AN1"
+      },
+      {
+        "Uin": 0,
+        "UserName": "@ca2a1a4053ea1e140c13b92c896d56a8abd062f9e2c8db464ed2144347130cf0",
+        "NickName": "Anonymous🙏",
+        "AttrStatus": 102437,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "谢国栋",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@214df75054cb7f5691d17cef6515989926083eccf26aba72ded65de2bde010e8",
+        "NickName": "Lai。",
+        "AttrStatus": 16879841,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "江涛。",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@0290c6141513b03834c2878e0cc6a40627d5460d2c7707828a0384a913ba4ce3",
+        "NickName": "风叶",
+        "AttrStatus": 4197,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@3c0d7def2aa0843cefadcc979cacd673",
+        "NickName": "小颺",
+        "AttrStatus": 102439,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": "sai"
+      },
+      {
+        "Uin": 0,
+        "UserName": "@eabc2805c592d999ba9082969ffab76097b765f83f2abae61f59354d2dc84602",
+        "NickName": "阿冲",
+        "AttrStatus": 33702181,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "不变是你",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@bfc60a2cf75ba76fabd610ba0e89a3b0243a97cb29cd4ee2923526e81120f5aa",
+        "NickName": "弓长旭",
+        "AttrStatus": 4133,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@01f357d6c04b0e73793f82e00632c4a24a4c1b235f4fe64f98d59fe88470b1d0",
+        "NickName": "kaven威",
+        "AttrStatus": 136485,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "李建威",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@297188f174a1fdb5d80d7f7a1b39c7747391500dd6ba2117faab22a8f4de7af0",
+        "NickName": "似水年华",
+        "AttrStatus": 233509,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@01c04abfdcd6fe3dc4c07218805381b0ed50e787ebf248d8f3a2e53c02a8bc6e",
+        "NickName": "condom",
+        "AttrStatus": 4197,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "condom-邝浩文",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@00fb89d6d7048089304be09051e93393adb68b8d1af892d60de3c4ee1b5c69e5",
+        "NickName": "Malloy。",
+        "AttrStatus": 104549,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "嘿，诗维",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@5a886c22084068bc73bf1a6b708838824ba108cb8cfad3c77a53cfb088ce0aa6",
+        "NickName": "lve",
+        "AttrStatus": 16912741,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@7a181f76d4fb6bdec345628638da19f8fcaeb2db3fcb3c7f64fd791e53095221",
+        "NickName": "JIE、",
+        "AttrStatus": 103333,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@f66b81f0b7ad0d5eb1a845b47a1261bfbaa2cd53dbe3c20a0b6588f10eba2ac6",
+        "NickName": "朦潴",
+        "AttrStatus": 17010789,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@a09f68a5e35660ea3efd0c3adf46188134180f8b37ee68444dda82891e0558b2",
+        "NickName": "韵",
+        "AttrStatus": 135203,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "金勇",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@99fc31286d1557757ac1f97fe9a24518ba75c4d1b0b8a26f5dc73e9155e14fd5",
+        "NickName": "冠威",
+        "AttrStatus": 16781349,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@cd7525a738cd232b58f4ac505b0655a59094f7b4ef84a012205001e90d523e6f",
+        "NickName": "在路上",
+        "AttrStatus": 33558629,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "阳洋",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@0324d7ec3455b5ae34ad088ef23fe695c20931967d7e5ff0748dfc914cd7970c",
+        "NickName": "興",
+        "AttrStatus": 4197,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "肖宗兴",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@e2407fae5153701b7967a34b77ff0a8f88f35633204c13e3ebc088b923b0a967",
+        "NickName": "则好",
+        "AttrStatus": 102501,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@e5154c1b71ffc60ef38a351f65163a5eb8236d8566790846c84fcdaaf06e96c1",
+        "NickName": "xyz",
+        "AttrStatus": 33656957,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "谢岳智",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@c388e2fa57388e70d19ad9cd95c29c1b8840ef26f76813d5aa614986f134d56a",
+        "NickName": "彬",
+        "AttrStatus": 16879717,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "海彬",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@1e8462ee21589f7ffa539571336a89a1f08523b427dcc222a46e9b7fa1b7c068",
+        "NickName": "庆",
+        "AttrStatus": 33558567,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@b5f9c1a3c5bba889b15e11128c89f6bda421b29bd342b6bab6daeb5b37582913",
+        "NickName": "JT",
+        "AttrStatus": 98341,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@30ea81f48357cf1c06f0162835b68deda429dc6ffc3cb004f38105660ab72ac3",
+        "NickName": "疾风千夜雨",
+        "AttrStatus": 33685541,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@f18e33e48ec385faaf4e766913bd53bb9ae0288c9272e8a2c892942f086389f8",
+        "NickName": "vbot",
+        "AttrStatus": 233509,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@9871fe39ce389630a2eb46bf26a4e93ad7966c4eee25f19f12a54acfbb936eac",
+        "NickName": "uncle-We1",
+        "AttrStatus": 16778727,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": ""
+      },
+      {
+        "Uin": 0,
+        "UserName": "@d443414d1d97536809146ea86c0cb7fc",
+        "NickName": "HanSon",
+        "AttrStatus": 33784807,
+        "PYInitial": "",
+        "PYQuanPin": "",
+        "RemarkPYInitial": "",
+        "RemarkPYQuanPin": "",
+        "MemberStatus": 0,
+        "DisplayName": "",
+        "KeyWord": "fas"
+      }
+    ],
+    "RemarkName": "",
+    "HideInputBarFlag": 0,
+    "Sex": 0,
+    "Signature": "",
+    "VerifyFlag": 0,
+    "OwnerUin": 0,
+    "PYInitial": "GSGLD2FWO",
+    "PYQuanPin": "gaosugongludi2fuwuou",
+    "RemarkPYInitial": "",
+    "RemarkPYQuanPin": "",
+    "StarFriend": 0,
+    "AppAccountFlag": 0,
+    "Statues": 1,
+    "AttrStatus": 0,
+    "Province": "",
+    "City": "",
+    "Alias": "",
+    "SnsFlag": 0,
+    "UniFriend": 0,
+    "DisplayName": "",
+    "ChatRoomId": 0,
+    "KeyWord": "",
+    "EncryChatRoomId": "@139176f717a8bfa594ae01a1919e29e8",
+    "IsOwner": 1
+  },
+  "sender": null,
+  "content": "[分享]",
+  "message": "<msg><appmsg appid=\"\" sdkver=\"0\"><title></title><des></des><action></action><type>8</type><showtype>0</showtype><soundtype>0</soundtype><mediatagname></mediatagname><messageext></messageext><messageaction></messageaction><content></content><contentattr>0</contentattr><url></url><lowurl></lowurl><dataurl></dataurl><lowdataurl></lowdataurl><appattach><totallen>1339148</totallen><attachid>0:0:2935aab17e6381b41f537849d10c22ba</attachid><emoticonmd5>2935aab17e6381b41f537849d10c22ba</emoticonmd5><fileext>pic</fileext><cdnthumbaeskey></cdnthumbaeskey><aeskey></aeskey></appattach><extinfo></extinfo><sourceusername></sourceusername><sourcedisplayname></sourcedisplayname><thumburl></thumburl><md5></md5><statextstr></statextstr></appmsg><fromusername>saivsjohncen</fromusername><scene>0</scene><appinfo><version>1</version><appname></appname></appinfo><commenturl></commenturl></msg>\n",
+  "time": 1490758735,
+  "fromType": "Group",
+  "msg": {
+    "MsgId": "2186308866882677225",
+    "FromUserName": "@@b761d35ece918bbff572e875388dfba288933cf7cb708cfb0d39f511a829e669",
+    "ToUserName": "@f18e33e48ec385faaf4e766913bd53bb9ae0288c9272e8a2c892942f086389f8",
+    "MsgType": 49,
+    "Content": "@3c0d7def2aa0843cefadcc979cacd673:<br/>&lt;msg&gt;&lt;appmsg appid=\"\" sdkver=\"0\"&gt;&lt;title&gt;&lt;/title&gt;&lt;des&gt;&lt;/des&gt;&lt;action&gt;&lt;/action&gt;&lt;type&gt;8&lt;/type&gt;&lt;showtype&gt;0&lt;/showtype&gt;&lt;soundtype&gt;0&lt;/soundtype&gt;&lt;mediatagname&gt;&lt;/mediatagname&gt;&lt;messageext&gt;&lt;/messageext&gt;&lt;messageaction&gt;&lt;/messageaction&gt;&lt;content&gt;&lt;/content&gt;&lt;contentattr&gt;0&lt;/contentattr&gt;&lt;url&gt;&lt;/url&gt;&lt;lowurl&gt;&lt;/lowurl&gt;&lt;dataurl&gt;&lt;/dataurl&gt;&lt;lowdataurl&gt;&lt;/lowdataurl&gt;&lt;appattach&gt;&lt;totallen&gt;1339148&lt;/totallen&gt;&lt;attachid&gt;0:0:2935aab17e6381b41f537849d10c22ba&lt;/attachid&gt;&lt;emoticonmd5&gt;2935aab17e6381b41f537849d10c22ba&lt;/emoticonmd5&gt;&lt;fileext&gt;pic&lt;/fileext&gt;&lt;cdnthumbaeskey&gt;&lt;/cdnthumbaeskey&gt;&lt;aeskey&gt;&lt;/aeskey&gt;&lt;/appattach&gt;&lt;extinfo&gt;&lt;/extinfo&gt;&lt;sourceusername&gt;&lt;/sourceusername&gt;&lt;sourcedisplayname&gt;&lt;/sourcedisplayname&gt;&lt;thumburl&gt;&lt;/thumburl&gt;&lt;md5&gt;&lt;/md5&gt;&lt;statextstr&gt;&lt;/statextstr&gt;&lt;/appmsg&gt;&lt;fromusername&gt;saivsjohncen&lt;/fromusername&gt;&lt;scene&gt;0&lt;/scene&gt;&lt;appinfo&gt;&lt;version&gt;1&lt;/version&gt;&lt;appname&gt;&lt;/appname&gt;&lt;/appinfo&gt;&lt;commenturl&gt;&lt;/commenturl&gt;&lt;/msg&gt;<br/>",
+    "Status": 3,
+    "ImgStatus": 2,
+    "CreateTime": 1490758735,
+    "VoiceLength": 0,
+    "PlayLength": 0,
+    "FileName": "",
+    "FileSize": "1339148",
+    "MediaId": "@crypt_cb400274_ed73c70c8e349dab503d978d2b31b52f35fdc13cf9544d1f44add98a38eab5bb129786f3e342259c22026ecd9f839ad7",
+    "Url": "",
+    "AppMsgType": 8,
+    "StatusNotifyCode": 0,
+    "StatusNotifyUserName": "",
+    "RecommendInfo": {
+      "UserName": "",
+      "NickName": "",
+      "QQNum": 0,
+      "Province": "",
+      "City": "",
+      "Content": "",
+      "Signature": "",
+      "Alias": "",
+      "Scene": 0,
+      "VerifyFlag": 0,
+      "AttrStatus": 0,
+      "Sex": 0,
+      "Ticket": "",
+      "OpCode": 0
+    },
+    "ForwardFlag": 0,
+    "AppInfo": {
+      "AppID": "",
+      "Type": 0
+    },
+    "HasProductId": 0,
+    "Ticket": "",
+    "ImgHeight": 0,
+    "ImgWidth": 0,
+    "SubMsgType": 0,
+    "NewMsgId": 2186308866882677200,
+    "OriContent": ""
+  },
+  "raw": {
+    "MsgId": "2186308866882677225",
+    "FromUserName": "@@b761d35ece918bbff572e875388dfba288933cf7cb708cfb0d39f511a829e669",
+    "ToUserName": "@f18e33e48ec385faaf4e766913bd53bb9ae0288c9272e8a2c892942f086389f8",
+    "MsgType": 49,
+    "Content": "@3c0d7def2aa0843cefadcc979cacd673:<br/>&lt;msg&gt;&lt;appmsg appid=\"\" sdkver=\"0\"&gt;&lt;title&gt;&lt;/title&gt;&lt;des&gt;&lt;/des&gt;&lt;action&gt;&lt;/action&gt;&lt;type&gt;8&lt;/type&gt;&lt;showtype&gt;0&lt;/showtype&gt;&lt;soundtype&gt;0&lt;/soundtype&gt;&lt;mediatagname&gt;&lt;/mediatagname&gt;&lt;messageext&gt;&lt;/messageext&gt;&lt;messageaction&gt;&lt;/messageaction&gt;&lt;content&gt;&lt;/content&gt;&lt;contentattr&gt;0&lt;/contentattr&gt;&lt;url&gt;&lt;/url&gt;&lt;lowurl&gt;&lt;/lowurl&gt;&lt;dataurl&gt;&lt;/dataurl&gt;&lt;lowdataurl&gt;&lt;/lowdataurl&gt;&lt;appattach&gt;&lt;totallen&gt;1339148&lt;/totallen&gt;&lt;attachid&gt;0:0:2935aab17e6381b41f537849d10c22ba&lt;/attachid&gt;&lt;emoticonmd5&gt;2935aab17e6381b41f537849d10c22ba&lt;/emoticonmd5&gt;&lt;fileext&gt;pic&lt;/fileext&gt;&lt;cdnthumbaeskey&gt;&lt;/cdnthumbaeskey&gt;&lt;aeskey&gt;&lt;/aeskey&gt;&lt;/appattach&gt;&lt;extinfo&gt;&lt;/extinfo&gt;&lt;sourceusername&gt;&lt;/sourceusername&gt;&lt;sourcedisplayname&gt;&lt;/sourcedisplayname&gt;&lt;thumburl&gt;&lt;/thumburl&gt;&lt;md5&gt;&lt;/md5&gt;&lt;statextstr&gt;&lt;/statextstr&gt;&lt;/appmsg&gt;&lt;fromusername&gt;saivsjohncen&lt;/fromusername&gt;&lt;scene&gt;0&lt;/scene&gt;&lt;appinfo&gt;&lt;version&gt;1&lt;/version&gt;&lt;appname&gt;&lt;/appname&gt;&lt;/appinfo&gt;&lt;commenturl&gt;&lt;/commenturl&gt;&lt;/msg&gt;<br/>",
+    "Status": 3,
+    "ImgStatus": 2,
+    "CreateTime": 1490758735,
+    "VoiceLength": 0,
+    "PlayLength": 0,
+    "FileName": "",
+    "FileSize": "1339148",
+    "MediaId": "@crypt_cb400274_ed73c70c8e349dab503d978d2b31b52f35fdc13cf9544d1f44add98a38eab5bb129786f3e342259c22026ecd9f839ad7",
+    "Url": "",
+    "AppMsgType": 8,
+    "StatusNotifyCode": 0,
+    "StatusNotifyUserName": "",
+    "RecommendInfo": {
+      "UserName": "",
+      "NickName": "",
+      "QQNum": 0,
+      "Province": "",
+      "City": "",
+      "Content": "",
+      "Signature": "",
+      "Alias": "",
+      "Scene": 0,
+      "VerifyFlag": 0,
+      "AttrStatus": 0,
+      "Sex": 0,
+      "Ticket": "",
+      "OpCode": 0
+    },
+    "ForwardFlag": 0,
+    "AppInfo": {
+      "AppID": "",
+      "Type": 0
+    },
+    "HasProductId": 0,
+    "Ticket": "",
+    "ImgHeight": 0,
+    "ImgWidth": 0,
+    "SubMsgType": 0,
+    "NewMsgId": 2186308866882677200,
+    "OriContent": ""
+  }
+}
 ```
 
 ### fromType
