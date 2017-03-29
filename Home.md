@@ -30,16 +30,16 @@ Welcome to the vbot wiki!
   - [群组变动 GroupChange](群组变动GroupChange)
   - [小程序 Mina](小程序Mina)
 
+- [集合](collection)
 - [联系人](联系人)
   - [自己 Myself](自己Myself)
   - [用户 Account](用户Account)
-  - [联系 人Contact](联系人Contact)
+  - [联系人 Contact](联系人Contact)
   - [群组 Group](群组Group)
   - [群组成员 Member](群组成员Member)
   - [公众号 Official](公众号Official)
   - [特殊账号 Special](特殊账号Special)
 
-- [集合](collection)
 - [API](api)
 - [其他](其他)
 - [Q&A](Q&A)
