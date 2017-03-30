@@ -5,6 +5,7 @@
 | ---------------   | ------| --------------------  |
 | [msg](#msg)       | array | 消息的原始数组         |
 | fee               | string| 转账金额（单位：元）    |
+|transcationId      | string| 转账ID                |
 
 ### msg
 
