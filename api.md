@@ -36,6 +36,7 @@
 |getMembersByNickname($groupUsername, $memberNickname, $blur = false)|根据昵称查找群成员|
 |setMap($username, $id)|根据username设置群组ID，方便查找|
 |getUsernameById($id)|根据ID查找群组|
+|getMemberByUsername($username, $memberUsername)|根据username获取群成员|
 
 ## 方法
 
