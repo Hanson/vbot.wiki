@@ -2,9 +2,9 @@
 
 Message 是所有消息类的父类，也就是所有消息都含有以下的属性（之后每个消息类就不再讲解这些公共属性）。
 
-Message的`msg['MsgId']`为一个很重要的属性，代表着一个消息的ID，之后也会比较常用，特别在资源消息类中尤为常见。
+Message的`raw['MsgId']`为一个很重要的属性，代表着一个消息的ID，之后也会比较常用，特别在资源消息类中尤为常见。
 
-**所有的msg中的content都是经过`html_entity_decode()`以及`str_replace('<br/>', "\n", $content)`的处理**
+**所有的Message中的message都是经过`html_entity_decode()`以及`str_replace('<br/>', "\n", $content)`的处理**
 
 **所有的message子类都会保存在`Hanson\Vbot\Collections\Message`中，可以通过 [message()](#获取某条历史信息) 获取存储message的单例实例**
 
