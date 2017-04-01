@@ -38,7 +38,7 @@
 |getUsernameById($id)|根据ID查找群组|
 |getMemberByUsername($username, $memberUsername)|根据username获取群成员|
 
-## 方法
+## 操作
 
 ### contact()
 
